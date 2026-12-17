@@ -1,0 +1,19 @@
+# Java compiled files
+*.class
+*.jar
+
+# Build folders
+bin/
+build/
+out/
+target/
+
+# VS Code settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Generated reports
+CyberLogReport.txt
